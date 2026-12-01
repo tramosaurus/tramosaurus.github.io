@@ -4,23 +4,6 @@ date: "2026-12-01"
 author: "T. Dang"
 ---
 
-<script>
-window.MathJax = {
-  tex: {
-    inlineMath: [['$', '$'], ['\\(', '\\)']],
-    displayMath: [['$$', '$$'], ['\\[', '\\]']],
-    macros: {
-      // Standard Steinmetz-style phasor angle with an extending overline
-      phase: ['{\\enclose{phasorangle}{#1}}', 1]
-    }
-  },
-  loader: {
-    load: ['[tex]/enclose']
-  }
-};
-</script>
-<script id="MathJax-script" async src="https://jsdelivr.net"></script>
-
 Answers are for problems assigned from the following resource:
 
 {{ site.e21 }}

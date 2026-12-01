@@ -9,15 +9,25 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 
+
+
     <script>
-    MathJax = {
-    tex: {
-        inlineMath: {'[+]': [['$', '$']]}
-    }
-    };
-    </script>
-    
-    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          macros: {
+            // Standard Steinmetz-style phasor angle with an extending overline
+            phase: ['{\\enclose{phasorangle}{#1}}', 1]
+          }
+        },
+        loader: {
+          load: ['[tex]/enclose']
+        }
+      };
+      </script>
+    <script id="MathJax-script" async src="https://jsdelivr.net"></script>
+   
 
     {% if page.title contains "Answers" %}
     <style type="text/css">
