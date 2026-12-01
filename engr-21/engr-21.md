@@ -21,4 +21,4 @@ Materials for this course are loosely based on the following textbook:
 - Chapter 5 Part 1 (answers) (hints)
 - Chapter 5 Part 2 ([answers](/engr-21/homework/ulaby-3rd-chapter-5-2)) (hints)
 - Chapter 6 ([answers](/engr-21/homework/ulaby-3rd-chapter-6)) (hints)
-- Chapter 7 ([answers](/homework/ulaby-3rd-chapter-7-1)) (hints)
+- Chapter 7 ([answers](/engr-21/homework/ulaby-3rd-chapter-7-1)) (hints)
