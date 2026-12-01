@@ -83,3 +83,55 @@ $i_a(t)=1.35\cos{(200t-58.16^{\circ})}\text{ A}$
 $\omega=200\text{ rad/s}$ or $\omega=292.8\text{ rad/s}$
 
 </details>
+
+## In-Class Example Answers
+
+<details markdown="1">
+<summary>Example 7.1</summary>
+
+1. $1 \text{ kHz}$
+2. $2000\pi \text{ rad/s}$
+3. $i(t)=20\cos{(2000\pi t+60^{\circ})}$
+
+</details>
+
+<details markdown="1">
+<summary>Example 7.2</summary>
+
+1. $16.67 \text{ ms}$
+2. $60 \text{ Hz}$
+3. $-25.1 \text{ mV}$
+
+</details>
+
+<details markdown="1">
+<summary>Example 7.3</summary>
+
+1. You will need to use the following identity: $$ cos(x \pm y)=\cos x \cos y \mp \sin x \sin y$$ as well as creating a pseudo-right triangle to recombine the $\sin$ and $\cos$ terms.
+2. You'll want to use the rectangular form ($x+jy$) when adding, and polar form ($y_m \phase{\phi}$) when converting from the phase domain to time domain.
+
+For both parts, the answer will be: $$ y_1+y_2 =44.72 \cos{(\omega t+33.43^\circ)} $$
+
+</details>
+
+<details markdown="1">
+<summary>Example 7.4</summary>
+
+1. $i_s=8\cos{(200,000t)} \rightarrow \mathbf{I} = 8 \phase{0^\circ}$ <br> $10 \text{ } \Omega \rightarrow 10\text{ } \Omega$ <br> $6 \text{ } \Omega \rightarrow 6 \text{ } \Omega$ <br> $40 \text{ }\mu\text{H} \rightarrow j8 \text{ } \Omega$ <br> $1 \text{ } \mu\text{F} \rightarrow -j5 \text{ } \Omega$
+2. $v=40\cos{(200,000t-36.870^\circ)} \text{ V}$ <br> $i_1=4\cos{(200,000t-36.870^\circ)} \text{ A}$ <br> $i_2=4\cos{(200,000t-90^\circ)} \text{ A}$ <br> $i_3=8\cos{(200,000t-53.130^\circ)} \text{ A}$
+
+</details>
+
+<details markdown="1">
+<summary>Example 7.5</summary>
+
+{{ site.fixme }}
+
+</details>
+
+<details markdown="1">
+<summary>Example 7.6</summary>
+
+$R=\frac{1}{3} \text{ } \Omega$
+
+</details>
