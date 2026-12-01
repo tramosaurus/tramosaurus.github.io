@@ -14,10 +14,10 @@ Answers are for problems assigned from the following resource:
 <summary>Problem 7.13</summary>
 
 1. $\mathbf{z}_1=7.21e^{-j33.69^{\circ}}$ <br> $\mathbf{z}_2=2.24e^{j153.43^{\circ}}$
-2. $|\mathbf{z}_1|=4.21$
+2. $\lvert\mathbf{z}_1\rvert=4.21$
 3. $\mathbf{z}_1\mathbf{z}_2=16.15e^{j119.74^{\circ}}$
 4. $\frac{\mathbf{z}_1}{\mathbf{z}_2}=3.22^{j172.88^{\circ}}$
-5. $\mathbf{z}_1^2=51.89e^{-j69.38^{\circ}}$ <br> $|\mathbf{z}_1|^2=51.98$
+5. $\mathbf{z}_1^2=51.89e^{-j69.38^{\circ}}$ <br> $\lvert\mathbf{z}_1\rvert^2=51.98$
 6. $\frac{\mathbf{z}_1}{\mathbf{z}_1-\mathbf{z}_2}=0.76e^{-j1.69^{\circ}}$
 
 </details>
